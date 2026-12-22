@@ -2,6 +2,10 @@
 
 Every change to `phase1/GUIDE-FOR-CLAUDE.md`, newest first. Added by `npm run kit:lock`; do not edit by hand.
 
+## 2026-12-22.1
+
+Self-links point to the new repo infyum-outreach-2026-12-22-improvements (README, guide incl. scheduled-run text, test RAW_URL); changelog history left as is.
+
 ## 2026-12-04.2
 
 Full-read fixes: narrowed choices may go in the scheduled task text; no warm-up split across days; checklist stories match 4.3 (never the same emoji twice in a row, story_reactions, address check); the two exception posts get a like only; follow-ups only inside the window; re-lookup before the follow; post count differs from the last 3; the same offer may repeat but not its wording; skipped-at-check people need only a skip_reason. README matches follow-ups.

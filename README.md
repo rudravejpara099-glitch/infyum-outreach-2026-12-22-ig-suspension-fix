@@ -12,9 +12,9 @@ Paste this into a new chat:
 
 ```
 Set me up with the INFYUM Instagram outreach kit (Phase 1). The full repo is
-https://github.com/rudravejpara099-glitch/infyum-outreach-2026-12-02-updated-comments
+https://github.com/rudravejpara099-glitch/infyum-outreach-2026-12-22-improvements
 Get it onto this computer if you can (git clone), otherwise read its files from the web. Begin with CLAUDE.md, then read
-https://raw.githubusercontent.com/rudravejpara099-glitch/infyum-outreach-2026-12-02-updated-comments/main/phase1/GUIDE-FOR-CLAUDE.md
+https://raw.githubusercontent.com/rudravejpara099-glitch/infyum-outreach-2026-12-22-improvements/main/phase1/GUIDE-FOR-CLAUDE.md
 completely, to the line END OF GUIDE, and follow it exactly. I am a user, not a developer: do not change any file. Read files as plain text, never a summary (if a web fetch summarises or refuses, download the file with curl). Tell me up front what I need to do, guide me step by step, ask me the setup questions once at the start, then do the work for me and only come back to me if Instagram signs me out or asks me to verify.
 ```
 
