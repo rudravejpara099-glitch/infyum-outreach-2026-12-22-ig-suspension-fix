@@ -2,6 +2,10 @@
 
 Every change to `phase1/GUIDE-FOR-CLAUDE.md`, newest first. Added by `npm run kit:lock`; do not edit by hand.
 
+## 2026-12-22.2
+
+Repo renamed to infyum-outreach-2026-12-22-ig-suspension-fix (purpose: stop Instagram suspensions); self-links in README, guide and test RAW_URL follow; changelog history left as is. No rule changed.
+
 ## 2026-12-22.1
 
 Self-links point to the new repo infyum-outreach-2026-12-22-improvements (README, guide incl. scheduled-run text, test RAW_URL); changelog history left as is.
