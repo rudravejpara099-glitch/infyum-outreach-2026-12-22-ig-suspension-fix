@@ -1,12 +1,12 @@
 # INFYUM Instagram Outreach
 
-**Paste one prompt into Claude. It sets you up in about 5 minutes, then finds the right prospects on Instagram, warms them up like a real person, and sends a friendly first message. If they don't reply, it sends up to 3 short follow-ups; the moment they reply, the conversation is yours.**
+**Paste one prompt into Claude. It sets you up in about 10 minutes, checks that your Instagram account is safe to use, then finds the right prospects, follows them, and sends each one a short, friendly question. If they don't reply, it sends one short follow-up; the moment they reply, the conversation is yours.**
 
 Nothing to install, no files to download, no account to create with us.
 
 ## Start
 
-Run this in the **Claude desktop app on your own computer** (not a cloud session), with the **Claude in Chrome** extension added and signed in (paid Claude plan), and the Instagram account you want to use signed in, in that Chrome profile. A spare account is the safe choice.
+Run this in the **Claude desktop app on your own computer** (not a cloud session), with the **Claude in Chrome** extension added and signed in (paid Claude plan), and the Instagram account you want to use signed in, in that Chrome profile. Use your main or an older account, not a new one.
 
 Paste this into a new chat:
 
@@ -15,16 +15,18 @@ Set me up with the INFYUM Instagram outreach kit (Phase 1). The full repo is
 https://github.com/rudravejpara099-glitch/infyum-outreach-2026-12-22-ig-suspension-fix
 Get it onto this computer if you can (git clone), otherwise read its files from the web. Begin with CLAUDE.md, then read
 https://raw.githubusercontent.com/rudravejpara099-glitch/infyum-outreach-2026-12-22-ig-suspension-fix/main/phase1/GUIDE-FOR-CLAUDE.md
-completely, to the line END OF GUIDE, and follow it exactly. I am a user, not a developer: do not change any file. Read files as plain text, never a summary (if a web fetch summarises or refuses, download the file with curl). Tell me up front what I need to do, guide me step by step, ask me the setup questions once at the start, then do the work for me and only come back to me if Instagram signs me out or asks me to verify.
+completely, to the line END OF GUIDE, and follow it exactly. I am a user, not a developer: do not change any file. Read files as plain text, never a summary (if a web fetch summarises or refuses, download the file with curl). Tell me up front what I need to do, guide me step by step, ask me the setup questions once at the start, then do the work for me and only come back to me if my account is not safe to use, or if Instagram shows a warning, signs me out or asks me to verify.
 ```
 
-Claude then walks you through a short interview, the Instagram sign-in, connecting **Apify** (required, free plan is enough) and **Google Sheets** (required for the INFYUM team, with the Google account the team Sheet is shared with).
+Claude then walks you through a short interview, the Instagram sign-in, the account safety check, connecting **Apify** (required, free plan is enough) and **Google Sheets** (required for the INFYUM team, with the Google account the team Sheet is shared with).
 
 ## What you can say
 
 | You say | Claude does |
 |---|---|
-| **"Do 15 profiles"** | Exactly 15: finds, checks, warms up and messages them, in a few sessions of random size at random times |
+| **"Go"** | Today's number of people: finds, checks, follows and messages them, in sessions of random size at random times |
+| **"Do 3 profiles"** | Exactly 3, but never more than today's number |
+| **"Safety check"** | Checks your account again, or helps you restart after a warning |
 | **"Find 10 prospects"** | Finds and checks prospects only, no Instagram actions on them |
 | **"Status"** | Today's counts and where every lead stands |
 | **"Schedule"** | Sets up Claude's scheduled tasks so it runs on its own (your computer must be awake, with Claude and Chrome open) |
@@ -44,20 +46,23 @@ Instagram actions happen only between **11:00 am and 10:00 pm US Eastern**, so i
 
 - **Who it picks:** any kind of business in **credit, tax, funding, real estate or wellness/fitness** that sells a service, based in the US. Public accounts with 1,000 to 70,000 followers (the INFYUM team uses up to 150,000), 10,000 to 30,000 first. At least 1 post in the last 14 days and more than 10 posts in total.
 - **Who it skips:** private or dead accounts, no or negligible engagement, closed DMs, agencies, big brands and competitors, anyone connected to the team (it searches their followers and following for each team username), anyone with an earlier conversation, anyone a teammate already worked, and the team's own accounts.
-- **Order for every person:** checks, then follow, then engage, then message, by a fixed checklist at the top of the guide.
-- **Warm-up:** follows them first, then opens a random 4 to 10 of their posts or reels from the last 30 days and likes and comments on each one as it opens it (no hunting for the best post), and likes every story frame, adding an emoji only where one fits. Comments say one simple, true thing about the post and match how people talk there. Never generic, never made up, never a comment-to-DM keyword.
-- **First message:** written fresh for each person, 1 to 4 short bubbles, with your name and INFYUM inside it, opening with a greeting and their name in their own style, built on something real from their profile and ending on one clear offer. No templates, no invented facts.
-- **Follow-ups:** up to 3 short ones, only if the person has not replied (about 3 to 4 days after the DM, then about 5 to 7 days, then about 7 to 10 days). The moment they reply, the conversation is yours.
-- **Timing:** every wait is random and human, never shorter than 20 seconds on a post, 1 minute between posts and 5 minutes before the message, and never the same pattern twice.
-- **No asking:** Claude never asks before a comment, a message or a follow-up. It logs every comment and message in the Sheet before it posts it.
-- **Aim:** 35 first messages a day per person, a target and not a cap.
+- **Account safety check first:** at most 3 Instagram accounts on one internet connection and on one computer, one Chrome profile per account, a real and complete profile with at least 9 posts, and two-factor login. A new account gets 3 weeks of normal use by hand first. Nothing happens on Instagram until the account is ready.
+- **Slow start:** 2 first messages a day, then 4, 6, 10, 15, 20, 25 and 30, one step up after 7 full days. Above 30 only when more than 15% reply. The day's number is a maximum.
+- **Stops at the first Instagram warning:** the account rests for at least 3 days, you find and fix the cause together, and it starts again at 2 a day.
+- **Order for every person:** checks, then follow, then a wait, then the message, by a fixed checklist at the top of the guide.
+- **Only a follow before the message:** no likes, no comments, no story views.
+- **First message:** two short bubbles, written fresh for each person: something real about them and one easy question, then one thing you noticed that could work better for them. No offer, link, emoji, name or company. No templates, no invented facts.
+- **Follow-up:** one short one, only if the person has not replied after 3 to 4 days. Never a second. The moment they reply, the conversation is yours, and you make the offer by hand.
+- **Timing:** every wait is random and human, never shorter than 1 minute between people and 5 minutes between the follow and the message, and never the same pattern twice.
+- **No asking:** Claude never asks before a message or a follow-up. It logs every message in the Sheet before it sends it.
 - **Score:** every prospect gets a 0 to 10 score and a one-line brief in the Sheet.
-- **Stops only** when you say stop, Instagram signs you out, or Instagram asks you to verify. Warnings are logged and worked around.
+- **Stops** when you say stop, Instagram shows a warning, signs you out or asks you to verify, or the day's number is reached.
 
 Everything is written out in [`phase1/GUIDE-FOR-CLAUDE.md`](phase1/GUIDE-FOR-CLAUDE.md), the file your Claude reads. You never have to.
 
 ## Worth knowing
 
-- Automated likes, comments, follows and messages can go against Instagram's rules, and Instagram can limit an account. The kit runs with no caps, so that risk is real. Use a spare account.
+- Automated follows and messages can go against Instagram's rules, and Instagram can limit an account. The safety check, the slow start and stopping at the first warning lower that risk. They cannot make it zero.
+- If you made a scheduled task before 23 December 2026, delete it and let Claude make a new one: the old one has the old rules in it.
 - Your leads live in your Google Sheet (the INFYUM team shares one private Sheet). Passwords and keys are never typed into the chat: you sign in yourself.
-- Once a person replies, they are yours. Claude never reads on or answers a reply; it only sends its follow-ups to people who have not replied.
+- Once a person replies, they are yours. Claude never reads on or answers a reply; it only sends its one follow-up to people who have not replied.

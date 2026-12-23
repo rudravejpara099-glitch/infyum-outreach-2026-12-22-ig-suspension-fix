@@ -2,6 +2,10 @@
 
 Every change to `phase1/GUIDE-FOR-CLAUDE.md`, newest first. Added by `npm run kit:lock`; do not edit by hand.
 
+## 2026-12-23.1
+
+Account safety (decision 0010): a guided account safety check in setup (network, device, account, behaviour, recovery) before anything happens on Instagram; a slow start of 2 first messages a day rising one level a week to 30, as a daily maximum in place of the aim of 35; everything on the account stops at the first Instagram warning, rests at least 3 days and restarts at 2; before the DM only a follow (no likes, comments or story views); first DM is two short bubbles, a question first, with no offer, link, emoji, name or company; one follow-up at most; the user makes the offer by hand after a reply. Sections 2.4 to 2.8 became 2.5 to 2.9.
+
 ## 2026-12-22.2
 
 Repo renamed to infyum-outreach-2026-12-22-ig-suspension-fix (purpose: stop Instagram suspensions); self-links in README, guide and test RAW_URL follow; changelog history left as is. No rule changed.
