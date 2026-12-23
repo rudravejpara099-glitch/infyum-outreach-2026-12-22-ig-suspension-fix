@@ -91,10 +91,20 @@ describe("kit names and values", () => {
     expect(guide).toContain("We only message US-based businesses in credit, tax, funding, real estate and wellness/fitness");
   });
 
-  it("the daily aim is 35 everywhere it is stated", () => {
-    const aims = [...guide.matchAll(/\b(\d+) (?:first messages )?a day\b/g)].map((m) => m[1]);
-    expect(aims.length).toBeGreaterThan(0);
-    expect(aims.filter((n) => n !== "35")).toEqual([]);
+  it("every daily number is one of the ramp levels (decision 0010)", () => {
+    const levels = ["2", "4", "6", "10", "15", "20", "25", "30"];
+    const daily = [...guide.matchAll(/\b(\d+) (?:first messages )?a day\b/g)].map((m) => m[1]);
+    expect(daily.length).toBeGreaterThan(0);
+    expect(daily.filter((n) => !levels.includes(n))).toEqual([]);
+    expect(guide).toContain(`| First messages a day | ${levels.join(" | ")} |`);
+  });
+
+  it("the rules replaced by decision 0010 do not come back", () => {
+    for (const [name, text] of [["guide", guide], ["README", readme]]) {
+      expect(text, `${name} still has a rule that decision 0010 replaced`).not.toMatch(
+        /no daily limits|not a reason to stop|worked around\b(?!,)|aim (?:is|of|for) 35|35 first messages|up to 3 (?:short )?follow-ups|spare account is the safe choice|every story frame/i,
+      );
+    }
   });
 
   it("does not mention retired things", () => {
@@ -104,8 +114,8 @@ describe("kit names and values", () => {
 });
 
 describe("kit agrees with the README and entry files", () => {
-  it("README and guide give the same ranges and daily aim", () => {
-    for (const fact of ["1,000 to 70,000", "10,000 to 30,000", "150,000", "35 first messages a day"]) {
+  it("README and guide give the same ranges and daily levels", () => {
+    for (const fact of ["1,000 to 70,000", "10,000 to 30,000", "150,000", "2 first messages a day"]) {
       expect(readme, `README is missing: ${fact}`).toContain(fact);
     }
   });
@@ -134,6 +144,13 @@ describe("kit scenarios (docs/kit-scenarios.json): the safety behaviours must st
   it("has a meaningful set with unique ids", () => {
     expect(scenarios.length).toBeGreaterThanOrEqual(25);
     expect(new Set(scenarios.map((s) => s.id)).size).toBe(scenarios.length);
+  });
+
+  it("the account safety check keeps its five steps in order", () => {
+    const check = sectionText(guide, "2.4") ?? "";
+    const at = ["Step 1. Network", "Step 2. Device", "Step 3. Account", "Step 4. Behaviour", "Step 5. Recovery"].map((s) => check.indexOf(s));
+    expect(at.every((n) => n > -1)).toBe(true);
+    expect([...at].sort((a, b) => a - b)).toEqual(at);
   });
 
   it.each(scenarios.map((s) => [s.id, s] as const))("%s", (_id, s) => {
