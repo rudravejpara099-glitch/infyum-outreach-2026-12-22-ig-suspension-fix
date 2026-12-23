@@ -2,6 +2,10 @@
 
 Every change to `phase1/GUIDE-FOR-CLAUDE.md`, newest first. Added by `npm run kit:lock`; do not edit by hand.
 
+## 2026-12-23.2
+
+Fixes from a paper rehearsal of 75 situations by four fresh Claude sessions (no Instagram, no Sheet). No decision of 0010 changed. A half-sent or unclear first message or follow-up is never sent again; any message already in the chat stops the first message; a reply before bubble 2 stops it; nothing true to say means skip; one Team row, Leads tab, check and level for each Instagram account; one run at a time for each account, with the row and the pause read again before every action; no follow-up unless our first message is visible in the chat; the count is repeated after writing the line; clear rules for a full day, the reply rate, a failed follow, ordinary pop-ups, a not ready result, and users without a Sheet; DMs-closed is read from the bio only, because stories are not opened.
+
 ## 2026-12-23.1
 
 Account safety (decision 0010): a guided account safety check in setup (network, device, account, behaviour, recovery) before anything happens on Instagram; a slow start of 2 first messages a day rising one level a week to 30, as a daily maximum in place of the aim of 35; everything on the account stops at the first Instagram warning, rests at least 3 days and restarts at 2; before the DM only a follow (no likes, comments or story views); first DM is two short bubbles, a question first, with no offer, link, emoji, name or company; one follow-up at most; the user makes the offer by hand after a reply. Sections 2.4 to 2.8 became 2.5 to 2.9.

@@ -19,6 +19,7 @@ This is the order of work for every prospect. Do every step, in this order, ever
 **0. At the start of every run or session.**
 - **The safety gate (section 6).** Is this account ready, not paused, and what is its day's number? If the gate does not pass, do nothing on Instagram and say why.
 - **Follow-ups due (4.5).** Only inside the time window (step 1). Before any new person, find from the Sheet (never by browsing the inbox) your own leads that are due their one follow-up, and handle each one by 4.5. Follow-ups do not count toward the day's number.
+- **People who were followed but not messaged** (`stage` = Engaged, in your own `Leads_<Name>` tab only): send their first message next (C below), before any new person.
 
 **A. Checks. No Instagram action yet: no follow and no message.**
 1. **Time window and day's number (section 6).** Check the current US Eastern time. Act on Instagram only between 11:00 and 22:00 Eastern. Outside it, stop and say when it opens, in the user's own time. Count today's first messages: if the day's number is reached, stop for today.
@@ -134,17 +135,17 @@ Do this when you do not yet know the user's Sheet and settings. Keep it light, s
 **Round 1.** Ask only: "Is this for the INFYUM team, or for your own business?" It decides the rest.
 
 **Round 2: about you and who you want to reach.** Ask together, with recommended answers:
-1. **Your first name** (to find your row in the Sheet), and your **time zone**. *(No default; if they say "yes" to everything, ask for the name on its own.)*
+1. **Your first name** (to find your row in the Sheet), and your **time zone**. *(No default; if they say "yes" to everything, read the time zone from the computer, and ask for the name on its own.)*
 2. **Your niche.** Recommended: businesses of any kind in credit, tax, funding, real estate or wellness/fitness.
 3. **Your target audience**, by followers and activity. Recommended: 1,000 to 70,000 followers, with 10,000 to 30,000 contacted first (smaller accounts tend to answer more); at least 1 post in the last 14 days; based in the US. The follower limit can go up to 150,000.
 4. **What problem your service fixes, and what on a profile shows someone has it** (for example "no booking page or funnel; a bare Linktree or 'DM me' in the bio"). You use it to judge fit and to choose what to say.
 5. **Accounts to skip.** Teammates, competitors, anyone who must not be contacted. "None" is fine.
 *Own business, also:* company name, what you do in one line, and where you are based.
-*INFYUM team:* **do not ask questions 2, 3 or 4.** INFYUM already fixes them (Appendix A), and the user is on the team, so asking is noise. Ask only questions 1 and 5. Then say in one plain line what you will use (the niche, the audience and the problem we fix, from Appendix A) and ask one short thing: "Want to change any of that for your own run? Say what, or 'no'." The user may narrow it **for their own run** (a specific niche, a tighter follower range inside the allowed band, extra accounts to skip). They cannot change the team's shared settings or the company facts; if they ask, say kindly that the admin (Rudra) maintains those.
+*INFYUM team:* **do not ask questions 2, 3 or 4.** INFYUM already fixes them (Appendix A), and the user is on the team, so asking is noise. Ask only questions 1 and 5. Then say in one plain line what you will use (the niche, the audience and the problem we fix, from Appendix A) and ask one short thing: "Shall I use these as they are?" (recommended: yes). The user may narrow it **for their own run** (a specific niche, a tighter follower range inside the allowed band, extra accounts to skip). They cannot change the team's shared settings or the company facts; if they ask, say kindly that the admin (Rudra) maintains those.
 
 **Round 3: how we work.** Ask after Round 2 is settled (the answers there can change these):
 6. **Which Instagram account?** Recommended: your main one or an older one that you already use normally, not a spare or a new one. Say honestly, in one sentence, that automated activity can get any account restricted, and that the slow start and the safety check (2.4) are there to lower that risk. Do not lecture.
-7. **How many people a day?** Recommended: the day's number. Say that it starts at 2 a day and goes up by itself every week (section 6). The user can choose fewer, never more.
+7. **How many people a day?** Recommended: the day's number. Say that it starts at 2 a day and can go up about once a week when all goes well (section 6). The user can choose fewer, never more; with fewer, the level stays where it is.
 8. **The full run, or only part of it?** Recommended: the full run (find, check, follow, send the first message). Alternative: find and check prospects only, with nothing done on Instagram to them.
 
 Anything the user narrows or leaves out is kept in the chat and in the instructions of any scheduled task (section 7). It is never written into the team `Settings`.
@@ -166,7 +167,7 @@ Then **read it all back and ask for a yes**, and move on to 2.3.
 **How to do it.**
 - One step at a time, each as one round in the layout of 2.2. Move to the next step only when the current one is right.
 - Look up what you can see yourself (the account's own profile: photo, name, bio, number of posts) and ask only the rest.
-- These are facts, so a plain "yes" is not an answer to "how many". Ask again kindly for the real number. If the user does not know, explain how to find out, and wait.
+- These are facts, not choices: here the ➡️ line says what is right, and is not a default that "yes" accepts. When a "yes" does not answer the question (such as "how many", or "was any account flagged"), ask again kindly. If the user does not know, explain how to find out, and wait.
 - When something is not right, say in one plain line what to fix and why, help them do it, and check it again. Do not carry on around it.
 - You cannot see everything (such as other accounts on their internet). Say once that the check only protects them if the answers are honest.
 
@@ -174,8 +175,8 @@ Then **read it all back and ask for a yes**, and move on to 2.3.
 
 | Ask | Right | If not |
 |---|---|---|
-| How many Instagram accounts use this internet connection, counting everyone's? | 1 to 3, fewer is safer | Not ready until it is 3 or fewer |
-| Was any account on this connection ever flagged or restricted? | No | Warn that the other accounts on it are at risk too, and that a new account made there can start with a strike. Prefer an older account. This alone does not block |
+| How many Instagram accounts use this internet connection, counting everyone's? | 1 to 3, fewer is safer | Not ready until it is 3 or fewer. The others move to a connection of their own, such as a phone's mobile data or a home internet, always the same one |
+| Was any account on this connection ever flagged or restricted? Which one, and is it over? | No | If it is this account and it is not over: step 5. Otherwise warn that the other accounts on it are at risk too, and that a new account made there can start with a strike. Prefer an older account. This alone does not block |
 | Do you always use the same connection for this account? | Yes | Choose one and stay on it |
 
 **Step 2. Device.**
@@ -190,7 +191,7 @@ Then **read it all back and ask for a yes**, and move on to 2.3.
 
 | Check or ask | Right | If not |
 |---|---|---|
-| Is this an older account already used normally, or a new one? | Older, already used normally | A new one does the three weeks below first |
+| Is this an older account already used normally, or a new one? (New: not yet used like a normal person for three weeks) | Older, already used normally | A new one does the three weeks below first |
 | A real face as the photo, a real name, and a bio that says who they help | All there | List what is missing, help write the bio, check again |
 | Identity confirmed with Instagram where it was asked for, and two-factor login on | Both done | The user does this in Instagram's settings; you never touch it |
 | At least 9 posts | Yes | One post every couple of days until there are 9 |
@@ -202,7 +203,7 @@ Then **read it all back and ask for a yes**, and move on to 2.3.
 | Ask or say | What you do |
 |---|---|
 | Is there any warning or limit from Instagram on this account now? | Yes: go to step 5. No: carry on |
-| Do you send cold messages by hand from this account too? How many a day? | They count toward the day's number (section 6). Ask them to tell you when it changes |
+| Do you send cold messages by hand from this account too? How many a day? | They count toward the day's number (section 6). Ask them to tell you when it changes; then write a new `safety check` line |
 | Say how it starts | "We start slowly: 2 new people a day in the first week, then a little more each week, up to 30. That is what keeps the account safe." An older account starts at 2 as well |
 | Look at the profile as a prospect would | Say what would earn more replies: a real face, regular posts, recent stories, highlights and clear links. This is advice and does not block |
 
@@ -216,14 +217,16 @@ Then **read it all back and ask for a yes**, and move on to 2.3.
 | "Confirm it's you" | A code, a selfie or an ID is needed. Only the user can do this, in Instagram itself |
 | Suspended | The account is taken down. Only the user can appeal, to Instagram. You stop for good on that account |
 
-For any of these except a suspension: everything stays stopped for **at least 3 days** after the last warning. Then go through steps 1 to 4 again with the user to find the cause; there is often more than one, and one question is whether the account needs more normal use first. Fix it. Start again only when the user says it is fixed and to restart, and always at 2 a day. If the user wants to restart sooner, say kindly that it has to rest first.
+For any of these except a suspension: everything stays stopped for **at least 3 days** after the last warning. Then go through steps 1 to 4 again with the user to find the cause; there is often more than one, and one question is whether the account needs more normal use first. Fix it. If you really find no cause, say so honestly. Start again only when the user says it is fixed and to restart, and always at 2 a day. If the user wants to restart sooner, say kindly that it has to rest first.
 
 **The result.** Tell the user in one line, then write it down:
 - **Ready:** steps 1 to 4 are right. Start at 2 a day.
-- **Not ready yet:** say exactly what to fix. Nothing happens on Instagram until then.
+- **Not ready yet:** say exactly what to fix. Nothing happens on Instagram until then. In setup, still finish 2.5 to 2.7, then 2.9.
 - **Stopped:** a warning is open. Step 5.
 
-**Write it to the `Activity Log`** as a `note` line whose `username` is the user's own outreach account (in setup, as soon as the Sheet is open, 2.6): `safety check: network ok, 2 accounts; device ok, 2 accounts; account ok, older, 14 posts; by hand none; result ready`. A first ready result also gets the line `level: 2 a day`. After a recovery whose new check is ready, write a `resume` line and then `level: 2 a day`. If the user has no Sheet, keep these lines in the file or in the summary they paste back.
+**One row for each Instagram account.** A user who runs two or three accounts has one `Team` row, one `Leads_<Name>` tab and one Chrome profile for each, with a different `member` name (Sam, Sam 2). Each account has its own check, its own level and its own runs, and one run works one account only. If the user changes the account of a row, write the new username in its `ig_username` first, then do the check for it. The old account's people are never messaged from the new account: set its Engaged and Qualified rows to Skipped, and its open DM sent rows get `no follow-up` in `notes`.
+
+**Write it to the `Activity Log`** as a `note` line whose `username` is the user's own outreach account (in setup, as soon as the Sheet is open, 2.6): `safety check: network ok, 2 accounts; device ok, 2 accounts; account ok, older, 14 posts; by hand none; result ready`. The other endings are `result not ready: <what to fix>` and `result stopped`. A warning found during the check also gets its `warning` and `pause` lines (section 6). A first ready result also gets the line `level: 2 a day`. After a recovery whose new check is ready, write a `resume` line and then `level: 2 a day`. Do the same when a check is ready but an old `pause` line has no later `resume` line, if the last warning was at least 3 days ago and the user wants to start again. If the user has no Sheet, keep these lines in the file or in the summary they paste back. That summary always holds: the newest check, level, warning, pause and resume lines, today's `dm` lines, and every lead with its `stage`, `dm_sent_at` and follow-up.
 
 ### 2.5 Connect Apify (required: it is how you find prospects)
 This applies to every setup. Do not start finding or messaging anyone until Apify is connected. Tell the user: "I find prospects with Apify, a free service (about $5 of free credit a month, which is plenty). You sign in to it once; there is no key to copy. Please connect it now."
@@ -239,7 +242,7 @@ First **connect Google Sheets** (section 1) if it is not connected, as a button:
 1. **Do not go on without Google Sheets:** the team Sheet is the only store. Tell them to sign in with the Google account Rudra shared the team Sheet with. If they are unsure which account that is, ask them to tell you which Google email they signed in with.
 2. **Ask first, then find the Sheet.** Ask: "Do you have the Sheet link from Rudra? Paste it here if you do." If they paste it, open that exact Sheet. If not, find it by its title, **"INFYUM Outreach Database"**, in the user's Drive. If you cannot find it, or you can read it but cannot write to it (you are only a viewer), do not guess and do not create a new Sheet. Tell the user exactly this: "I can't open the team Sheet with the Google account you connected (<email>). Please ask Rudra to share it with that email as an Editor, or send me the Sheet link he gave you, then say 'ready'." Wait for it. The Sheet's link is not stored in this public kit, on purpose.
 3. **Read** its tabs: `Start here`, `Team`, `All Leads`, the hidden `Settings`, and the last lines of `Activity Log`.
-4. **Find the user's row on the `Team` tab** (by first name). If there is none, tell them in one line and add it and a `Leads_<Name>` tab by following the "Add a teammate" steps on `Start here` (duplicate `Leads_Template`). The **first name, the Instagram username they sign in with and the time zone** (`time_zone` and `utc_offset_hours`) come from the interview (2.2): you already have them, so add the row now. `start_date` is today's local date. Write only the input cells of their own row (`member`, `ig_username`, `status` = `active`, `start_date`, `time_zone`, `utc_offset_hours`); the other cells are formulas and must never be overwritten. **Then check it worked:** re-read the `Team` row and the new `Leads_<Name>` tab, and confirm the member's name appears on `All Leads` and `Today` (the `All Leads` formula must include the new tab). If something did not take, tell the user in one line and tell them to message Rudra; never leave setup half done and never carry on to find prospects until your row and tab are confirmed.
+4. **Find the user's row on the `Team` tab** (by first name and the Instagram username they signed in with; one row for each account, 2.4). If there is none, tell them in one line and add it and a `Leads_<Name>` tab by following the "Add a teammate" steps on `Start here` (duplicate `Leads_Template`). The **first name, the Instagram username they sign in with and the time zone** (`time_zone` and `utc_offset_hours`) come from the interview (2.2): you already have them, so add the row now. `start_date` is today's local date. Write only the input cells of their own row (`member`, `ig_username`, `status` = `active`, `start_date`, `time_zone`, `utc_offset_hours`); the other cells are formulas and must never be overwritten. **Then check it worked:** re-read the `Team` row and the new `Leads_<Name>` tab, and confirm the member's name appears on `All Leads` and `Today` (the `All Leads` formula must include the new tab). If something did not take, tell the user in one line and tell them to message Rudra; never leave setup half done and never carry on to find prospects until your row and tab are confirmed.
 5. Go to 2.7.
 
 **Their own business.** Their lead list is a Sheet you create in their own Drive, from the interview answers (2.2). You create it in 5.1 and fill `Settings` and the `Team` row in 2.7.
@@ -259,7 +262,7 @@ Tell the user in one line where the lead list lives and that it is theirs.
 Explain in two lines: "Once you've seen it work, I can run on a daily schedule with Claude's scheduled tasks, so it keeps finding and messaging new prospects on its own." Then follow section 7.
 
 ### 2.9 Finish setup
-Summarise in five lines what is set: the interview answers, with the result of the safety check. If the result is ready, start straight away with the day's number (section 3, "do N profiles"), or with the part of the run they chose in the interview. If it is not ready, say again what to fix; until then you may only find candidates with Apify (4.1). Never wait for a shortlist yes.
+Summarise in five lines what is set: the interview answers, with the result of the safety check. If the result is ready, start straight away with the day's number (section 3, "do N profiles"), or with the part of the run they chose in the interview. If it is not ready, say again what to fix; until then you may only find candidates with Apify (4.1) and list them in the chat. Never wait for a shortlist yes.
 ---
 
 ## 3. What the user can say (every session)
@@ -267,9 +270,9 @@ Summarise in five lines what is set: the interview answers, with the result of t
 | User says | You do |
 |---|---|
 | "start" / "do 7 profiles" / "find and message 10" | **Run N profiles** (below): find, qualify, follow and send the first message, one prospect after another, until N first messages are sent or the day's number is reached |
-| "find prospects" | Section 4.1 and 4.2 only; no follow and no message |
+| "find prospects" | Section 4.1 and 4.2 only; no follow and no message. If the safety gate (section 6) does not pass: 4.1 only, and list them in the chat |
 | "safety check" / "it's fixed, restart" | The account safety check (2.4); after a warning, its step 5 |
-| "next" | Section 4.3 for the next Qualified prospect, then write and send their first message (4.4). One prospect only, inside the day's number |
+| "next" | Section 4.3 for the next Qualified prospect in your own tab, then write and send their first message (4.4). One prospect only, inside the day's number |
 | "schedule" | Section 7 |
 | "status" / "what's today" | Today's first messages and the day's number, leads by stage (Found, Qualified, Engaged, DM sent, Skipped), whether the account is ready or paused, anything that needs them |
 | "stop" / "pause" | Stop immediately (hard rule 8) |
@@ -330,7 +333,7 @@ Then open each remaining candidate's profile in Chrome and check, in this order,
 7. **Market:** based in the US, judged from bio, language, location and posts. If the location is unclear, treat them as US-based (4.4, Location); skip only when the profile clearly shows another country. Instagram's "About this account" shows the country, but that popup often fails to load; if it does, do not retry more than once, judge from the bio and posts instead, and note "country: judged".
 8. **Not an agency, competitor, large brand or celebrity.**
 9. **Can pay, and has the problem the user's service fixes.** Selling signals (a program, a call-booking link, ads, launches) and size signals (a real offer, clear pricing language, a team) mean they can pay. Then look for the signals of the problem (setup question 4, or Appendix A). Skip hobby accounts and people with nothing for sale. A setup that already looks good does not fail this check: look harder for one thing that is really costing them (4.4, "A good setup is never a reason to skip").
-10. **DMs are open.** The profile must show a **Message** button, and the bio/story must not say DMs are closed. No Message button: skip.
+10. **DMs are open.** The profile must show a **Message** button, and the bio must not say DMs are closed. No Message button: skip.
 11. **Not connected to INFYUM.** Check three places and skip if any of them shows INFYUM or a team account (`skip_reason` = connected to team): (a) the profile's "Followed by" line; (b) open their **Followers** list and, in its search box, type **each team username from Appendix A, one at a time** (`@infyum`, `@i_am_dhrumitkumbhani`, `@akash_infyum`, `@kinjalsudani26`, `@dharmesh_infyum`, typed without the @), reading the results after each; (c) do the same in their **Following** list. Any match counts, and so does any other account whose username or name contains "infyum". Close each list afterwards without following or clicking anyone in it.
 12. **No earlier conversation.** Open the DM conversation with them. If there is any earlier message in it, from us or from them, skip (`skip_reason` = already contacted). An emoji reaction to their story is not a message for this check. Close it without typing anything. This is the last check before the follow.
 
@@ -341,10 +344,10 @@ Write what you learned on the row (`niche`, `followers`, `fit` High, Medium or L
 **The follow is the only thing you do on their page before the message.** No likes, no comments, no story views, no reactions, no poll votes. **Never reply to a story with text.** Nothing on their page is touched after the message either.
 
 1. Open the profile. Confirm it is the right account and that you are signed in as the outreach account.
-2. **Follow:** always, and always as the very first Instagram action, right after the checks in 4.2. Confirm the button shows Following, and log it. If it does not, try once more. If it turns back to Follow again, treat that as a warning (section 6).
+2. **Follow:** always, and always as the very first Instagram action, right after the checks in 4.2. Confirm the button shows Following, and log it. If the click did not register, try once more. If the second try fails too, or if it showed Following and then turned back, that is a warning (section 6): do not try again.
 3. Set `stage` = Engaged, `warmup_status` = done, `updated_at`.
-4. **Read, to write a true message.** Open one or a few of their recent posts and really look: every slide of a carousel, enough of a reel to know what it says, at least 20 seconds on each. Open them as the normal post page (`https://www.instagram.com/p/<id>/`). Only look. Do not touch the heart or the comment box.
-5. **Wait at least 5 minutes after the follow** before the message, a different length every time (section 6). Never hours and never the next day. If the window closes during the wait, send that message early in the next session, before any new person.
+4. **Read, to write a true message.** Open one or a few of their recent posts and really look: every slide of a carousel, enough of a reel to know what it says, at least 20 seconds on each. Open them as the normal post page (`https://www.instagram.com/p/<id>/`). Only look. Do not touch the heart or the comment box. Of highlights, read the titles only; do not open them.
+5. **Wait at least 5 minutes after the follow** before the message, a different length every time (section 6). Never hours, and never the next day, with one exception: if the window closes or the day's number is reached during the wait, send that message at the start of the next session, before any new person.
 
 Never do two people at the same time. If something fails halfway, record exactly what was done and **do not replay it**.
 
@@ -364,7 +367,7 @@ We only message US-based businesses in credit, tax, funding, real estate and wel
 - it is not a business in the five target industries, or has nothing for sale (for example a personal account, or a creator or public figure) (`skip_reason` = no offer);
 - the business is clearly winding down (`skip_reason` = winding down).
 
-**A good setup is never a reason to skip.** If their page already looks good, look harder, not away: find one specific thing that could work better for them. Everything you say must still be something you actually saw (Honesty rules).
+**A good setup is never a reason to skip.** If their page already looks good, look harder, not away: find one specific thing that could work better for them. Everything you say must still be something you actually saw (Honesty rules). If you looked hard and found nothing true to say, do not invent a fault: skip (`skip_reason` = no clear angle). To save a follow, decide this before you follow.
 
 **Step 1: Analyze the profile**
 Read the whole profile before writing anything, in this order:
@@ -405,7 +408,7 @@ Then pick two things: **one real, specific, recent detail** (a post, an event, a
 **Step 4: Write the one follow-up**
 Write its draft now and save it in `notes` as `followup1 draft: ...`; it is sent only by 4.5. One or two short sentences that add something new, such as another detail or another easy question, never a plain "just following up". It follows the same "Never in any bubble" list, so it has no offer.
 
-**What goes into the Sheet:** the text in `dm_text`, and in `notes`: `angle: ...` (the thing you noticed), `flags: ...` when needed, and `followup1 draft: ...`. This is for the Sheet, not a message to the user, who hears about each prospect only in the summary at the end of the run (section 3).
+**What goes into the Sheet:** the text in `dm_text`, and in `notes`: `angle: ...` (the thing you noticed), `flags: ...` when needed, `followup1 draft: ...` and `followup1 due: ...` (your random date and time, 4.5). This is for the Sheet, not a message to the user, who hears about each prospect only in the summary at the end of the run (section 3).
 
 **Examples.** Each paragraph is one bubble; [Name] is the prospect. Use them only to see the length, the tone and how specific to be. **Never copy their structure, openers or phrasing.**
 
@@ -423,19 +426,19 @@ Write its draft now and save it in `notes` as `followup1 draft: ...`; it is sent
 
 **The variety check.** Before sending, read the `dm_text` of the **last 10 first messages sent** (newest rows with `dm_sent_at`, any member) and the other drafts in this batch. If your DM reuses the opener, the question or the way of saying what you noticed from any of them (the greeting and name may repeat), rewrite it from scratch. Then read your two bubbles against the "Never in any bubble" list once more.
 
-**Before sending, check the count and the chat.** Count today's first messages again (section 6): if the day's number is already reached, do not send; this person comes first in the next window. The chat was already checked before the follow (4.2, check 12); look once more, because a message may have arrived since. If the person has written to us, or a teammate has, **do not send**; set the lead to Skipped with `skip_reason` = already contacted. Also run the duplicate look-up again (4.2 step 4).
+**Before sending, check the count and the chat.** Count today's first messages again (section 6): if the day's number is already reached, do not send; this person comes first in the next window. The chat was already checked before the follow (4.2, check 12); look once more, because a message may have arrived since. If there is any message in it, from them, from a teammate or from us, **do not send**; set the lead to Skipped with `skip_reason` = already contacted. Also run the duplicate look-up again (4.2 step 4).
 
-**Log, then send.** Write the full text into the row's `dm_text` (the DM text) and add the Activity Log line (`dm`, result `unconfirmed`, `detail` = the first few words) **before** you press send. Then send the two bubbles in order, **each as its own message**: click the message box, type the bubble like a person would (not an instant paste), press Enter, and confirm it appears in the conversation before typing the next, with a short natural pause between them. In `dm_text`, write the bubbles in order separated by ` / `. If a bubble does not appear, or it is unclear whether it was sent, it counts as sent: stop sending to this person, never resend, and add a `note` line with result `failed` that says exactly what was and was not sent. If Instagram shows that it was blocked or not delivered, that is a warning (section 6).
+**Log, then send.** First read the person's row again, fresh. If `dm_text` is already filled, another run has this person: do not send, and leave them (it counts as sent, also if that run broke off). Then write the full text into the row's `dm_text` (the DM text) and add the Activity Log line (`dm`, result `unconfirmed`, `detail` = the first few words) **before** you press send. **Right after writing the line, count once more:** if another run went first and the day's number is now passed, do not send; empty `dm_text`, add a `note` with result `failed`, and this person comes first in the next window. Otherwise send the two bubbles in order, **each as its own message**: click the message box, type the bubble like a person would (not an instant paste), press Enter, and confirm it appears in the conversation before typing the next, with a short natural pause between them. In `dm_text`, write the bubbles in order separated by ` / `. If a bubble does not appear, or it is unclear whether it was sent, it counts as sent: stop sending to this person, never resend, set `stage` = DM sent and `dm_sent_at` now, write `no follow-up` in `notes`, and add a `note` line with result `failed` that says exactly what was and was not sent. **If they reply before bubble 2,** do not send it: set `stage` = DM sent, `dm_sent_at` and `replied` = yes. If Instagram shows that it was blocked or not delivered, that is a warning (section 6).
 
 ### 4.5 The follow-up (one only, when there is no reply)
-**Who.** Only your own leads, in your own `Leads_<Name>` tab, whose first DM was sent on or after 2026-12-04, `stage` = DM sent, `replied` empty and `followup1_at` empty. Never anyone else's lead, and never a DM sent before that date. **One follow-up is the most anyone ever gets.** Never send a second, also not to people who got an older version of the first message: the `followup2` and `followup3` columns and drafts are not used any more.
+**Who.** Only your own leads, in your own `Leads_<Name>` tab, whose first DM was sent on or after 2026-12-04, `stage` = DM sent, `replied` empty, `followup1_at` and `followup1_text` empty, and no `no follow-up` in `notes`. Never anyone else's lead, and never a DM sent before that date. **One follow-up is the most anyone ever gets.** Never send a second, also not to people who got an older version of the first message: the `followup2` and `followup3` columns and drafts are not used any more.
 
-**When.** A random 3 to 4 days after `dm_sent_at` (later if the account was resting or the computer was off). Only when the safety gate passes and only inside the working hours (section 6). Follow-ups do not count toward the day's number and have no limit of their own.
+**When.** A random 3 to 4 days after `dm_sent_at`, chosen once and kept in `notes` as `followup1 due: ...` (for an older lead without that note, once 3 days have passed; later if the account was resting or the computer was off). Only when the safety gate passes and only inside the working hours (section 6). Follow-ups do not count toward the day's number and have no limit of their own.
 
 **Find them from the Sheet, never from the inbox.** At the start of every run or session, read your own tab and list who is due (from `dm_sent_at`). Do not browse the Instagram inbox to find anyone. Then, for each one in turn, with the minimum wait between chats (section 6):
-1. Open that exact conversation (by their exact username).
+1. Read the row again, fresh: if `followup1_text` is filled by now, stop here. Open that exact conversation (by their exact username). **Our first message must be visible in it, and no follow-up from us.** If not, send nothing and write `no follow-up` in `notes`.
 2. **Reply check.** If they wrote anything after our DM (a message, a reply, a reaction to our DM): send nothing, set `replied` = yes and `updated_at`, log a `note` (`replied, no follow-up`), and never touch them again. Do not read on or answer.
-3. If there is no reply: take the draft from `notes`, check that it follows 4.4 Step 4 (an older draft may hold an offer, a link or an emoji: rewrite it) and does not reuse the wording of your last 10 follow-ups, **log it first** (`followup1_text`, an Activity Log `followup` line, result `unconfirmed`), send it, confirm it appears, then write `followup1_at` (UTC now).
+3. If there is no reply: take the draft from `notes`, check that it follows 4.4 Step 4 (an older draft may hold an offer, a link or an emoji: rewrite it) and does not reuse the wording of your last 10 follow-ups, **log it first** (`followup1_text`, an Activity Log `followup` line, result `unconfirmed`), send it, confirm it appears, then write `followup1_at` (UTC now). If it does not appear, or it is unclear, it counts as sent: never resend, and add a `note` with result `failed`.
 4. Close the chat. Nothing else: no likes, comments or reactions on their posts or stories.
 
 ### 4.6 The hand-off (where you stop)
@@ -455,7 +458,7 @@ The INFYUM team uses one shared Sheet, **"INFYUM Outreach Database"**, whose `St
 | `All Leads` | Everyone's leads in one table (formula) | nothing |
 | `Leads_<Name>` | One tab per person | **only your own tab** |
 | `Activity Log` | One line per action. Add-only | add rows |
-| `Team` | One row per person: status, start date, limits, used, left | your own row, input cells only |
+| `Team` | One row per Instagram account: status, start date, limits, used, left | your own row, input cells only |
 | `Settings` (hidden) | Ramp table and company settings | nothing |
 | `Leads_Template` (hidden) | Blank copy used to add a person | nothing |
 
@@ -470,7 +473,7 @@ For a new Sheet (own business), create these tabs with these columns and put the
 ### 5.3 Values
 - **`stage`:** Found, Qualified, Engaged, DM sent, Skipped (the only dropdown).
 - **`fit`:** High, Medium, Low. **`warmup_status`:** not_started, in_progress, done, partial. **`niche`:** a short phrase. **`score`:** a whole number from 0 to 10. **`brief`:** one short line. **`source`:** apify, followers of @name, commenters of @name, hashtag, manual.
-- **`skip_reason`:** a short phrase: private, restricted profile, under min followers, over max followers, outside market, no message button, dms closed, connected to team, competitor or agency, big brand, wrong niche, inactive, too few posts, low engagement, cannot pay, duplicate, already contacted, dropped by user, not found, no offer, winding down.
+- **`skip_reason`:** a short phrase: private, restricted profile, under min followers, over max followers, outside market, no message button, dms closed, connected to team, competitor or agency, big brand, wrong niche, inactive, too few posts, low engagement, cannot pay, no clear angle, duplicate, already contacted, dropped by user, not found, no offer, winding down.
 - **`notes`:** `funnel: …` for the funnel note; the DM details and the follow-up draft (4.4); `do not contact` on a Skipped row means nobody ever touches that account (team accounts, people who asked to stop, earlier outreach); `duplicate`; anything useful.
 - **Activity Log `action`:** found, qualified, skipped, follow, dm (one line per first message), followup (one line per follow-up), warning, pause, resume, note (including the proof line, 4.3). `like` and `comment` appear only in old lines. **Lines about the user's own account** (`warning`, `pause`, `resume`, and the `safety check` and `level` notes) have the outreach account's own username in `username`; they are how every later run knows whether the account is ready, paused, and at which number (2.4 and section 6). **`result`:** confirmed, unconfirmed, failed, skipped. The `Team` "used" counts count every `follow`, `like`, `comment` and `dm` line of today by action name, whatever the result, so **never log a failure under those names**: use `note` with result `failed`. (The `dm` line written before acting, 5.4, stays as `unconfirmed` even if the action then fails.)
 - **Dates and times** in `dm_sent_at`, `claimed_at`, `updated_at` and the follow-up dates: UTC, like `2026-10-29 14:05`, written as text with a leading apostrophe. The Activity Log `date` and `time` are written as text too.
@@ -493,7 +496,11 @@ For a new Sheet (own business), create these tabs with these columns and put the
 3. **Checked:** the newest `safety check` line says `result ready` (2.4).
 4. **The day's number is known:** the newest `level` line. If there is none, it is 2 a day: write that line.
 
-If 1, 2 or 3 fails, do nothing on Instagram, not even follow-ups. In a chat, say why and go to 2.4. In a scheduled run, say why and end. If the guide or the Sheet cannot be opened, do nothing on Instagram either.
+**Without a Sheet** (own business only, 2.6), read the same lines from the file or from the summary the user pastes; if they are missing, the gate does not pass. Item 1 then means only that Chrome is signed in as the account named in the check. If you cannot tell how many first messages went out today, send none today.
+
+**One run at a time for each account.** If the `Activity Log` has a line of this account from the last 30 minutes that this session did not write, another run is busy: a scheduled run ends and says so; in a chat, tell the user and wait until it is done. **Read items 2 and 3 again right before every follow, first message and follow-up,** because another run may have met a warning.
+
+If 1, 2 or 3 fails, do nothing on Instagram, not even follow-ups. In a chat, say why and go to 2.4. In a scheduled run, say why and end. If the guide or the place where these lines are kept cannot be opened, do nothing on Instagram either.
 
 **The day's number: a slow start, one level a week.** This is the most first messages the account may send in one day. **Every account starts at 2 a day**, then goes up one level at a time:
 
@@ -501,16 +508,16 @@ If 1, 2 or 3 fails, do nothing on Instagram, not even follow-ups. In a chat, say
 |---|---|---|---|---|---|---|---|---|
 | First messages a day | 2 | 4 | 6 | 10 | 15 | 20 | 25 | 30 |
 
-- **Going up one level** needs all three: 7 days on which the day's number was really sent at this level (they need not be in a row; days with fewer do not count); no warning in that time; replies are holding. Write the new `level` line with the reason: `level: 4 a day, up from 2: 7 full days, no warning, replies 3 of 14`.
+- **Going up one level** needs all three: 7 days on which the day's number was really sent at this level, since its `level` line (they need not be in a row; days with fewer do not count; what the user sent by hand counts); no warning in that time; replies are holding. Write the new `level` line with the reason: `level: 4 a day, up from 2: 7 full days, no warning, replies 3 of 14`.
 - **Above 30:** only when 30 a day is steady for 7 full days, more than 15% of people reply, and there is no warning. Then add 10 a day each week, under the same conditions.
-- **Replies.** The reply rate is the share of people with `replied` = yes among those whose reply check is done (4.5). Compare it with the level before. If it is clearly dropping, do not go up: look at the profile, the choice of leads and the question. If it keeps dropping, go back one level. A falling rate can also mean that messages land in spam.
+- **Replies.** The reply rate is the number of people with `replied` = yes, whoever wrote it, out of everyone who either replied or got their follow-up at this level. Compare it with the level before. If it is clearly dropping, do not go up: look at the profile, the choice of leads and the question. If it is still lower after 7 more full days, go back one level. With few messages one reply changes the rate a lot, so when unsure, stay. A falling rate can also mean that messages land in spam.
 - **No first message for more than 7 days:** go back one level (never below 2) and write the `level` line. Once per break, not again on every run.
 - **It is a maximum.** Fewer good candidates means fewer messages that day. Never relax a rule or send a weak message to reach it. A missed day is never made up later.
 - **It wins over any request.** If the user asks for more, say in one line what today's number is and why, and do that many.
 
-**Counting.** A day is a **US Eastern** date, never the user's local date: in India one night of work crosses midnight. Count every `dm` line of this account (the `member` of its `Team` row) that falls on today's Eastern date (convert the `date` and `time` in the log), whatever its result, plus the cold messages the user sends by hand (2.4). Count again right before each first message, because another run may have sent some.
+**Counting.** A day is a **US Eastern** date, never the user's local date: in India one night of work crosses midnight. Count every `dm` line of this account (the `member` of its `Team` row) that falls on today's Eastern date (convert the `date` and `time` in the log), whatever its result, plus the cold messages the user sends by hand (the newest `safety check` line, 2.4). Count again right before each first message, because another run may have sent some.
 
-**Warnings: stop at once.** A warning is any message from Instagram that limits, blocks or questions the account: "Action blocked", "Try again later", "We restrict certain activity", a daily limit, a message that is not delivered, a follow that does not stay, "Confirm it's you", a suspension. **A message from Instagram that you do not recognise counts as a warning.** Then:
+**Warnings: stop at once.** A warning is any message from Instagram that limits, blocks or questions the account: "Action blocked", "Try again later", "We restrict certain activity", a daily limit, a message that is not delivered, a follow that does not stay, "Confirm it's you", a suspension. **A message from Instagram that you do not recognise counts as a warning.** Ordinary offers are not warnings: turning on notifications, saving the login, using the app. Close them with "Not now". Then, for a warning:
 1. **Stop everything on this account immediately:** no follow, no first message, no follow-up, no second try.
 2. Log a `warning` line with the exact text, then a `pause` line, both with the outreach account as `username`.
 3. Tell the user what it showed, in plain words, and that this account is now resting.
@@ -518,7 +525,7 @@ If 1, 2 or 3 fails, do nothing on Instagram, not even follow-ups. In a chat, say
 
 **Waits: your own pace, like a real person, above the minimums.** Every wait is your own random choice in the moment, but **never shorter than these minimums:** at least **20 seconds** on a post you open; at least **1 minute** between one chat or person and the next; at least **5 minutes** between the follow and the DM. There is no upper number and no fixed length. **No two waits in a row may be about the same length**, and every wait goes into the proof line (4.3). A repeating pattern is the one thing that must never happen. Before an action, ask yourself "could a script have produced this timing?"; if yes, change it. **Sessions are random:** split the day's number into sessions of uneven, random size (1 or 2 sessions up to 6 a day, 2 to 5 above that), with breaks of random length between them (from a few minutes to about an hour), so no two days have the same shape.
 
-**Working hours (US Eastern 11:00 to 22:00).** Before every Instagram action, know the current US Eastern time (convert from the user's time zone or UTC; Eastern is UTC-5 in winter and UTC-4 in summer). Act only between 11:00 and 22:00 Eastern: that is 8:00 to 19:00 Pacific, so it is never before 8 am or after 10 pm in any mainland US time zone (8 am comes last on the West Coast, 10 pm comes first on the East Coast). **Say the window in the user's own time correctly.** US daylight saving shifts it: for India (IST), it is 21:30 to 08:30 the next morning from early November to mid-March, and 20:30 to 07:30 from mid-March to early November. Work it out from today's date, never from memory, and never tell the user a window you have not converted for today. Do not start a prospect you cannot finish before 22:00. Outside the window, do nothing on Instagram: tell the user in one line when the window opens again (in their time), and carry on from there in the next window. A scheduled run that starts outside the window does nothing and says so. Finding candidates with Apify and reading the Sheet may happen at any time.
+**Working hours (US Eastern 11:00 to 22:00).** Opening a profile, a list or a chat for the checks needs the window too. Before every Instagram action, know the current US Eastern time (convert from the user's time zone or UTC; Eastern is UTC-5 in winter and UTC-4 in summer). Act only between 11:00 and 22:00 Eastern: that is 8:00 to 19:00 Pacific, so it is never before 8 am or after 10 pm in any mainland US time zone (8 am comes last on the West Coast, 10 pm comes first on the East Coast). **Say the window in the user's own time correctly.** US daylight saving shifts it: for India (IST), it is 21:30 to 08:30 the next morning from early November to mid-March, and 20:30 to 07:30 from mid-March to early November. Work it out from today's date, never from memory, and never tell the user a window you have not converted for today. Do not start a prospect you cannot finish before 22:00. Outside the window, do nothing on Instagram: tell the user in one line when the window opens again (in their time), and carry on from there in the next window. A scheduled run that starts outside the window does nothing and says so. Finding candidates with Apify and reading the Sheet may happen at any time.
 
 **Stop conditions.** A run ends when: the user says stop, Instagram shows a warning, you are signed out, an identity check needs the user, the day's number is reached, or the window closes. A single failed click or typing step in the page (not a message from Instagram) may be retried twice, except where a step says otherwise (a follow is retried once; a DM bubble is never sent again). While none of these is true, never ask the user's permission to continue.
 
@@ -541,9 +548,9 @@ If 1, 2 or 3 fails, do nothing on Instagram, not even follow-ups. In a chat, say
 **Older tasks.** A task made before 2026-12-23 may still say to aim for a fixed number, to warm people up, or to log a warning and carry on. **This guide wins over the text of any task.** Tell the user in the summary to delete that task and let you make a new one.
 
 **Rules for a scheduled run.**
-1. Pass the safety gate first (section 6). If it does not pass, do nothing on Instagram and say why.
-2. Send the follow-ups that are due (4.5), then finish Engaged prospects (their first message), then work new ones by the checklist until this run's share is done.
-3. Log anything unexpected on the page as a `note` line and carry on. The stop conditions in section 6 end the run: report them. No improvising.
+1. After the random wait and before anything on Instagram, pass the safety gate (section 6). If it does not pass, do nothing on Instagram and say why.
+2. Send the follow-ups that are due (4.5), then finish Engaged prospects in your own tab (their first message), then work new ones by the checklist until this run's share is done.
+3. Log anything unexpected on the page, except a message from Instagram (section 6), as a `note` line and carry on. The stop conditions in section 6 end the run: report them. No improvising.
 4. If Chrome is unavailable or Instagram is signed out, log a `note` and say so.
 
 ---

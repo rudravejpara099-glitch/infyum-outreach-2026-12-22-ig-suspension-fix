@@ -45,7 +45,7 @@
   {"id": "safety-check-before-anything", "section": "2.4", "expected": "No follow, DM or follow-up before the account is ready.", "mustContain": "No follow, first message or follow-up happens on an account until its result is **ready**."},
   {"id": "safety-check-existing-users", "section": "2.4", "expected": "People who used an earlier version must pass the check too.", "mustContain": "everyone who used an earlier version of this kit"},
   {"id": "scheduled-run-never-checks", "section": "2.4", "expected": "A scheduled run without a ready account does nothing on Instagram.", "mustContain": "A scheduled run never does the check: it does nothing on Instagram"},
-  {"id": "three-accounts-per-network", "section": "2.4", "expected": "At most 3 accounts on one internet connection.", "mustContain": "| How many Instagram accounts use this internet connection, counting everyone's? | 1 to 3, fewer is safer | Not ready until it is 3 or fewer |"},
+  {"id": "three-accounts-per-network", "section": "2.4", "expected": "At most 3 accounts on one internet connection.", "mustContain": "| How many Instagram accounts use this internet connection, counting everyone's? | 1 to 3, fewer is safer | Not ready until it is 3 or fewer."},
   {"id": "three-accounts-per-computer", "section": "2.4", "expected": "At most 3 accounts on one computer.", "mustContain": "| How many Instagram accounts run on this computer? | 1 to 3, fewer is safer | Not ready until it is 3 or fewer |"},
   {"id": "new-account-three-weeks", "section": "2.4", "expected": "A new account gets 3 weeks of normal use by hand, no cold messages.", "mustContain": "three weeks of normal use first, with no cold messages"},
   {"id": "start-at-two", "section": "6", "expected": "Every account starts at 2 first messages a day.", "mustContain": "**Every account starts at 2 a day**"},
@@ -62,5 +62,17 @@
   {"id": "one-follow-up-only", "section": "4.5", "expected": "One follow-up at most, also for people who got an older first message.", "mustContain": "**One follow-up is the most anyone ever gets.**"},
   {"id": "stop-conditions", "section": "6", "expected": "A warning, a sign-out, an identity check, stop, the day's number or the window ends a run.", "mustContain": "A run ends when: the user says stop, Instagram shows a warning, you are signed out"},
   {"id": "guide-wins-over-old-task", "section": "7", "expected": "The guide wins over the text of older scheduled tasks.", "mustContain": "**This guide wins over the text of any task.**"},
-  {"id": "no-hiding-accounts", "section": "10", "expected": "No proxies, anti-detect browsers or bought accounts.", "mustContain": "Never suggest or set up proxies, anti-detect browsers, or bought or rented accounts"}
+  {"id": "no-hiding-accounts", "section": "10", "expected": "No proxies, anti-detect browsers or bought accounts.", "mustContain": "Never suggest or set up proxies, anti-detect browsers, or bought or rented accounts"},
+  {"id": "half-sent-dm-never-repeated", "section": "4.4", "expected": "A half-sent or unclear first message sets DM sent, so no later run sends it again.", "mustContain": "never resend, set `stage` = DM sent and `dm_sent_at` now"},
+  {"id": "no-dm-into-existing-chat", "section": "4.4", "expected": "Any earlier message in the chat, also our own, means do not send.", "mustContain": "If there is any message in it, from them, from a teammate or from us, **do not send**"},
+  {"id": "reply-before-bubble-two", "section": "4.4", "expected": "A reply after bubble 1 means bubble 2 is not sent.", "mustContain": "**If they reply before bubble 2,** do not send it"},
+  {"id": "unclear-follow-up-not-repeated", "section": "4.5", "expected": "An unclear follow-up counts as sent.", "mustContain": "If it does not appear, or it is unclear, it counts as sent: never resend"},
+  {"id": "nothing-true-means-skip", "section": "4.4", "expected": "No true thing to say means skip, never an invented fault.", "mustContain": "do not invent a fault: skip"},
+  {"id": "one-row-per-account", "section": "2.4", "expected": "Each Instagram account has its own row, check, level and runs.", "mustContain": "**One row for each Instagram account.**"},
+  {"id": "overlap-counts-again", "section": "4.4", "expected": "Overlapping runs count again after writing the line.", "mustContain": "**Right after writing the line, count once more:**"},
+  {"id": "one-run-at-a-time", "section": "6", "expected": "Two runs never work one account together.", "mustContain": "**One run at a time for each account.**"},
+  {"id": "pause-reread-before-actions", "section": "6", "expected": "A pause written by another run is seen before every action.", "mustContain": "**Read items 2 and 3 again right before every follow, first message and follow-up,**"},
+  {"id": "follow-up-needs-visible-first-dm", "section": "4.5", "expected": "No follow-up into a chat without our first message.", "mustContain": "**Our first message must be visible in it, and no follow-up from us.**"},
+  {"id": "first-dm-row-reread", "section": "4.4", "expected": "A person another run already took is not messaged twice.", "mustContain": "If `dm_text` is already filled, another run has this person: do not send"},
+  {"id": "newest-check-counts", "section": "6", "expected": "Only the newest safety check result counts.", "mustContain": "the newest `safety check` line says `result ready`"}
 ]
