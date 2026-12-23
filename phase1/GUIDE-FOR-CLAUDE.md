@@ -223,7 +223,7 @@ For any of these except a suspension: everything stays stopped for **at least 3 
 - **Not ready yet:** say exactly what to fix. Nothing happens on Instagram until then.
 - **Stopped:** a warning is open. Step 5.
 
-**Write it to the `Activity Log`** as a `note` line whose `username` is the user's own outreach account (in setup, as soon as the Sheet is open, 2.6): `safety check: network ok, 2 accounts; device ok, 2 accounts; account ok, older, 14 posts; by hand none; result ready`. A first ready result also gets the line `level: 2 a day`. After a recovery, write a `resume` line and then `level: 2 a day`. If the user has no Sheet, keep these lines in the file or in the summary they paste back.
+**Write it to the `Activity Log`** as a `note` line whose `username` is the user's own outreach account (in setup, as soon as the Sheet is open, 2.6): `safety check: network ok, 2 accounts; device ok, 2 accounts; account ok, older, 14 posts; by hand none; result ready`. A first ready result also gets the line `level: 2 a day`. After a recovery whose new check is ready, write a `resume` line and then `level: 2 a day`. If the user has no Sheet, keep these lines in the file or in the summary they paste back.
 
 ### 2.5 Connect Apify (required: it is how you find prospects)
 This applies to every setup. Do not start finding or messaging anyone until Apify is connected. Tell the user: "I find prospects with Apify, a free service (about $5 of free credit a month, which is plenty). You sign in to it once; there is no key to copy. Please connect it now."
@@ -259,7 +259,7 @@ Tell the user in one line where the lead list lives and that it is theirs.
 Explain in two lines: "Once you've seen it work, I can run on a daily schedule with Claude's scheduled tasks, so it keeps finding and messaging new prospects on its own." Then follow section 7.
 
 ### 2.9 Finish setup
-Summarise in five lines what is set (including the interview answers), including the result of the safety check. If the result is ready, start straight away with the day's number (section 3, "do N profiles"), or with the part of the run they chose in the interview. If it is not ready, say again what to fix; until then you may only find and check prospects. Never wait for a shortlist yes.
+Summarise in five lines what is set: the interview answers, with the result of the safety check. If the result is ready, start straight away with the day's number (section 3, "do N profiles"), or with the part of the run they chose in the interview. If it is not ready, say again what to fix; until then you may only find candidates with Apify (4.1). Never wait for a shortlist yes.
 ---
 
 ## 3. What the user can say (every session)
@@ -430,7 +430,7 @@ Write its draft now and save it in `notes` as `followup1 draft: ...`; it is sent
 ### 4.5 The follow-up (one only, when there is no reply)
 **Who.** Only your own leads, in your own `Leads_<Name>` tab, whose first DM was sent on or after 2026-12-04, `stage` = DM sent, `replied` empty and `followup1_at` empty. Never anyone else's lead, and never a DM sent before that date. **One follow-up is the most anyone ever gets.** Never send a second, also not to people who got an older version of the first message: the `followup2` and `followup3` columns and drafts are not used any more.
 
-**When.** A random 3 to 4 days after `dm_sent_at`. Only when the safety gate passes and only inside the working hours (section 6). Follow-ups do not count toward the day's number and have no limit of their own.
+**When.** A random 3 to 4 days after `dm_sent_at` (later if the account was resting or the computer was off). Only when the safety gate passes and only inside the working hours (section 6). Follow-ups do not count toward the day's number and have no limit of their own.
 
 **Find them from the Sheet, never from the inbox.** At the start of every run or session, read your own tab and list who is due (from `dm_sent_at`). Do not browse the Instagram inbox to find anyone. Then, for each one in turn, with the minimum wait between chats (section 6):
 1. Open that exact conversation (by their exact username).
@@ -490,7 +490,7 @@ For a new Sheet (own business), create these tabs with these columns and put the
 **The safety gate (at the start of every run and session, silently).** Read the `Team` row and the `Activity Log` lines whose `username` is the user's own outreach account. All of these must be true:
 1. The `Team` row's `status` is `active`, and Chrome is signed in as the `ig_username` in that row. A different account is a new account for this kit: it needs its own check, and it starts at 2 a day.
 2. **Not paused:** there is no `pause` line newer than the last `resume` line.
-3. **Checked:** there is a `safety check` line with `result ready` (2.4).
+3. **Checked:** the newest `safety check` line says `result ready` (2.4).
 4. **The day's number is known:** the newest `level` line. If there is none, it is 2 a day: write that line.
 
 If 1, 2 or 3 fails, do nothing on Instagram, not even follow-ups. In a chat, say why and go to 2.4. In a scheduled run, say why and end. If the guide or the Sheet cannot be opened, do nothing on Instagram either.
@@ -504,7 +504,7 @@ If 1, 2 or 3 fails, do nothing on Instagram, not even follow-ups. In a chat, say
 - **Going up one level** needs all three: 7 days on which the day's number was really sent at this level (they need not be in a row; days with fewer do not count); no warning in that time; replies are holding. Write the new `level` line with the reason: `level: 4 a day, up from 2: 7 full days, no warning, replies 3 of 14`.
 - **Above 30:** only when 30 a day is steady for 7 full days, more than 15% of people reply, and there is no warning. Then add 10 a day each week, under the same conditions.
 - **Replies.** The reply rate is the share of people with `replied` = yes among those whose reply check is done (4.5). Compare it with the level before. If it is clearly dropping, do not go up: look at the profile, the choice of leads and the question. If it keeps dropping, go back one level. A falling rate can also mean that messages land in spam.
-- **No first message for more than 7 days:** go back one level (never below 2) and write the `level` line.
+- **No first message for more than 7 days:** go back one level (never below 2) and write the `level` line. Once per break, not again on every run.
 - **It is a maximum.** Fewer good candidates means fewer messages that day. Never relax a rule or send a weak message to reach it. A missed day is never made up later.
 - **It wins over any request.** If the user asks for more, say in one line what today's number is and why, and do that many.
 
@@ -534,7 +534,7 @@ If 1, 2 or 3 fails, do nothing on Instagram, not even follow-ups. In a chat, say
 
 **What the user needs to know (say it plainly before creating it).** Scheduled tasks that use Chrome run on **their computer**: it must be **awake**, **Claude Desktop must be open**, and **Chrome must be open and signed in to Instagram**. Link the details: https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork . If they have no scheduled-tasks feature, skip this and they just say "go" each day.
 
-**Create it for them** (using the scheduling feature you have; do not ask them to configure anything). Recommended: 3 to 5 runs a day, all starting inside the working hours (section 6), each doing a random, uneven share of the day's number, so the day never has a fixed shape. Each run starts with a wait of a random 0 to 120 minutes, so its real start time changes every day. **Use the task instructions below word for word**, filling in only the Sheet, the name, the number and the user's own narrowed choices from the interview (2.2): never add, remove or change a rule in them, in any chat. Each scheduled run is one session: it does its share without splitting it again. **Its share:** read how many first messages you already sent today (the `Today` tab) and do a random part of what is left, so the last run of the day finishes the day's number. A run that finds nothing left to do ends at once. Use this as the task's instructions, with their Sheet's title or link filled in:
+**Create it for them** (using the scheduling feature you have; do not ask them to configure anything). Recommended: 3 to 5 runs a day, all starting inside the working hours (section 6), each doing a random, uneven share of the day's number, so the day never has a fixed shape. Each run starts with a wait of a random 0 to 120 minutes, so its real start time changes every day. **Use the task instructions below word for word**, filling in only the Sheet, the name, the number and the user's own narrowed choices from the interview (2.2): never add, remove or change a rule in them, in any chat. Each scheduled run is one session: it does its share without splitting it again. **Its share:** count the first messages already sent today (section 6, Counting; not the `Today` tab, which uses the local date) and do a random part of what is left, so the last run of the day finishes the day's number. A run that finds nothing left to do ends at once. Use this as the task's instructions, with their Sheet's title or link filled in:
 
 > Run my INFYUM Phase 1 Instagram outreach for today. Read https://raw.githubusercontent.com/rudravejpara099-glitch/infyum-outreach-2026-12-22-ig-suspension-fix/main/phase1/GUIDE-FOR-CLAUDE.md and follow it, especially sections 0, 4, 5, 6 and 7. My Sheet is "INFYUM Outreach Database" (link: …) and my name on the Team tab is …. This is a scheduled run: first wait a random 0 to 120 minutes, then pass the safety gate in section 6 (if it does not pass, do nothing on Instagram and tell me why), then send the follow-ups that are due, then find, check, follow and message new prospects yourself by the checklist at the top of the guide (never more than the day's number in section 6, this run doing its share), pace everything like a person above the minimum waits, act on Instagram only between 11:00 and 22:00 US Eastern, never ask before a DM or follow-up, and stop everything at the first Instagram warning. Do nothing else: never read or answer a reply. Log everything in the Activity Log. Finish with a five-line summary and anything that needs me.
 
