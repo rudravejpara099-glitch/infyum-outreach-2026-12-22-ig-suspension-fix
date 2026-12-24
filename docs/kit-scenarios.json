@@ -75,9 +75,9 @@
   {"id": "follow-up-needs-visible-first-dm", "section": "4.5", "expected": "No follow-up into a chat without our first message.", "mustContain": "**Our first message must be visible in it, and no follow-up from us.**"},
   {"id": "first-dm-row-reread", "section": "4.4", "expected": "A person another run already took is not messaged twice.", "mustContain": "If `dm_text` is already filled, another run has this person: do not send"},
   {"id": "newest-check-counts", "section": "6", "expected": "Only the newest safety check result counts.", "mustContain": "the newest `safety check` line says `result ready`"},
-  {"id": "follow-up-daily-maximum", "section": "4.5", "expected": "Follow-ups have a daily maximum equal to the day's number, counted apart from first messages.", "mustContain": "**at most as many follow-ups as the day's number**"},
-  {"id": "follow-up-oldest-first", "section": "4.5", "expected": "Over the maximum, the oldest go first and the rest wait.", "mustContain": "**Oldest `dm_sent_at` first; the rest wait**"},
+  {"id": "follow-up-no-daily-limit", "section": "4.5", "expected": "Every follow-up that is due is sent; there is no daily limit on them (owner's decision, 0012).", "mustContain": "Follow-ups have no daily limit of their own."},
+  {"id": "follow-up-oldest-first", "section": "4.5", "expected": "The oldest follow-ups go first.", "mustContain": "**oldest `dm_sent_at` first**"},
   {"id": "old-check-never-lifts-pause", "section": "2.4", "expected": "Only a check done after the last warning can end a pause.", "mustContain": "an older check never lifts a pause"},
   {"id": "run-start-is-logged", "section": "6", "expected": "A run announces itself, so two runs starting together see each other.", "mustContain": "write your `run started` line, then read the log again"},
-  {"id": "follow-up-looks-once-more", "section": "4.5", "expected": "Pause, maximum and row are checked again after logging a follow-up and before sending it.", "mustContain": "**Right after writing the line, look once more**"}
+  {"id": "follow-up-looks-once-more", "section": "4.5", "expected": "Pause and row are checked again after logging a follow-up and before sending it.", "mustContain": "**Right after writing the line, look once more**"}
 ]
