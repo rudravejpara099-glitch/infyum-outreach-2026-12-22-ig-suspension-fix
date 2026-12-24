@@ -2,6 +2,10 @@
 
 Every change to `phase1/GUIDE-FOR-CLAUDE.md`, newest first. Added by `npm run kit:lock`; do not edit by hand.
 
+## 2026-12-24.4
+
+Second paper round: every log line carries its run's number, so a crashed run is told apart from a busy one; a run is never silent for more than 20 minutes; the first message gets the same last look as the follow-up (pause, row, count), and its row is read before the chat.
+
 ## 2026-12-24.3
 
 Each run has its own number in run started and run ended, so a run that backs off never hides one that is still busy.
