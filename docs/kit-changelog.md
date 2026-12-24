@@ -2,6 +2,10 @@
 
 Every change to `phase1/GUIDE-FOR-CLAUDE.md`, newest first. Added by `npm run kit:lock`; do not edit by hand.
 
+## 2026-12-24.6
+
+No daily limit on follow-ups, as the owner decided on 23 December (0011 withdrawn); three account details from the video added to the safety check
+
 ## 2026-12-24.5
 
 A short wait before the last look, so two runs writing the same row see each other's text.

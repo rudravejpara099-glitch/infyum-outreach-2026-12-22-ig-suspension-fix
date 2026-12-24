@@ -1,6 +1,6 @@
 # 0011: Follow-ups have a daily maximum
 
-Date: 2026-12-24 · Status: chosen by Claude after the owner left the choice to it
+Date: 2026-12-24 · Status: replaced by 0012 the same day
 
 ## Context
 Follow-ups had no limit of their own (0010). After a rest, an account restarting at 2 first messages a day could send every overdue follow-up on the same day, for example 40.
