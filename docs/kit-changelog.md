@@ -2,6 +2,18 @@
 
 Every change to `phase1/GUIDE-FOR-CLAUDE.md`, newest first. Added by `npm run kit:lock`; do not edit by hand.
 
+## 2026-12-24.3
+
+Each run has its own number in run started and run ended, so a run that backs off never hides one that is still busy.
+
+## 2026-12-24.2
+
+Fixes from a paper rehearsal of 20 situations. Only a check done after the last warning lifts a pause; a run logs run started and run ended so overlapping runs see each other; a follow-up is checked again after it is logged; a first message whose run broke off is closed as sent; the summary without a Sheet holds more; account changes, 'next' and 'find prospects' are clear about follow-ups.
+
+## 2026-12-24.1
+
+Follow-ups get a daily maximum equal to the day's number of first messages, counted apart, oldest first, the rest wait (decision 0011). Before, they had no limit, so a rested account could send all overdue ones in one day.
+
 ## 2026-12-23.2
 
 Fixes from a paper rehearsal of 75 situations by four fresh Claude sessions (no Instagram, no Sheet). No decision of 0010 changed. A half-sent or unclear first message or follow-up is never sent again; any message already in the chat stops the first message; a reply before bubble 2 stops it; nothing true to say means skip; one Team row, Leads tab, check and level for each Instagram account; one run at a time for each account, with the row and the pause read again before every action; no follow-up unless our first message is visible in the chat; the count is repeated after writing the line; clear rules for a full day, the reply rate, a failed follow, ordinary pop-ups, a not ready result, and users without a Sheet; DMs-closed is read from the bio only, because stories are not opened.

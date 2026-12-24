@@ -52,7 +52,7 @@ Instagram actions happen only between **11:00 am and 10:00 pm US Eastern**, so i
 - **Order for every person:** checks, then follow, then a wait, then the message, by a fixed checklist at the top of the guide.
 - **Only a follow before the message:** no likes, no comments, no story views.
 - **First message:** two short bubbles, written fresh for each person: something real about them and one easy question, then one thing you noticed that could work better for them. No offer, link, emoji, name or company. No templates, no invented facts.
-- **Follow-up:** one short one, only if the person has not replied after 3 to 4 days. Never a second. The moment they reply, the conversation is yours, and you make the offer by hand.
+- **Follow-up:** one short one, only if the person has not replied after 3 to 4 days. Never a second. At most as many follow-ups a day as today's number of first messages; the oldest go first and the rest wait. The moment they reply, the conversation is yours, and you make the offer by hand.
 - **Timing:** every wait is random and human, never shorter than 1 minute between people and 5 minutes between the follow and the message, and never the same pattern twice.
 - **No asking:** Claude never asks before a message or a follow-up. It logs every message in the Sheet before it sends it.
 - **Score:** every prospect gets a 0 to 10 score and a one-line brief in the Sheet.
