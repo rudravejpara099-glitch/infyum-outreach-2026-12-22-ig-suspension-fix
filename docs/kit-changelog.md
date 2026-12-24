@@ -2,6 +2,14 @@
 
 Every change to `phase1/GUIDE-FOR-CLAUDE.md`, newest first. Added by `npm run kit:lock`; do not edit by hand.
 
+## 2026-12-24.8
+
+Clearer safety gate wording; the welcome says the Gmail sign-in is needed
+
+## 2026-12-24.7
+
+Email check at the start and end of every run; proxies and anti-detect browser optional; hand-sent messages not counted; only the industry matters
+
 ## 2026-12-24.6
 
 No daily limit on follow-ups, as the owner decided on 23 December (0011 withdrawn); three account details from the video added to the safety check
