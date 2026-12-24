@@ -6,7 +6,7 @@ Nothing to install, no files to download, no account to create with us.
 
 ## Start
 
-Run this in the **Claude desktop app on your own computer** (not a cloud session), with the **Claude in Chrome** extension added and signed in (paid Claude plan), and the Instagram account you want to use signed in, in that Chrome profile. Use your main or an older account, not a new one.
+Run this in the **Claude desktop app on your own computer** (not a cloud session), with the **Claude in Chrome** extension added and signed in (paid Claude plan), and the Instagram account you want to use signed in, in that Chrome profile, together with the Gmail that gets its emails. Use your main or an older account, not a new one.
 
 Paste this into a new chat:
 
@@ -44,11 +44,12 @@ Instagram actions happen only between **11:00 am and 10:00 pm US Eastern**, so i
 
 ## The rules
 
-- **Who it picks:** any kind of business in **credit, tax, funding, real estate or wellness/fitness** that sells a service, based in the US. Public accounts with 1,000 to 70,000 followers (the INFYUM team uses up to 150,000), 10,000 to 30,000 first. At least 1 post in the last 14 days and more than 10 posts in total.
-- **Who it skips:** private or dead accounts, no or negligible engagement, closed DMs, agencies, big brands and competitors, anyone connected to the team (it searches their followers and following for each team username), anyone with an earlier conversation, anyone a teammate already worked, and the team's own accounts.
-- **Account safety check first:** at most 3 Instagram accounts on one internet connection and on one computer, one Chrome profile per account, a real and complete profile with at least 9 posts, and two-factor login. A new account gets 3 weeks of normal use by hand first. Nothing happens on Instagram until the account is ready.
-- **Slow start:** 2 first messages a day, then 4, 6, 10, 15, 20, 25 and 30, one step up after 7 full days. Above 30 only when more than 15% reply. The day's number is a maximum.
+- **Who it picks:** any kind of business in **credit, tax, funding, real estate or wellness/fitness**, based in the US. Only the industry matters, not the business model. Public accounts with 1,000 to 70,000 followers (the INFYUM team uses up to 150,000), 10,000 to 30,000 first. At least 1 post in the last 14 days and more than 10 posts in total.
+- **Who it skips:** private or dead accounts, no or negligible engagement, closed DMs, big brands and competitors (marketing, web and funnel agencies), anyone connected to the team (it searches their followers and following for each team username), anyone with an earlier conversation, anyone a teammate already worked, and the team's own accounts.
+- **Account safety check first:** at most 3 Instagram accounts on one internet connection and on one computer, one Chrome profile per account, a real and complete profile with at least 9 posts, and two-factor login. A new account gets 3 weeks of normal use by hand first. For more than 3 accounts, a proxy and an anti-detect browser are optional; you set them up yourself. Nothing happens on Instagram until the account is ready.
+- **Slow start:** 2 first messages a day, then 4, 6, 10, 15, 20, 25 and 30, one step up after 7 full days. Above 30 only when more than 15% reply. The day's number is a maximum. Messages you send by hand are not counted.
 - **Stops at the first Instagram warning:** the account rests for at least 3 days, you find and fix the cause together, and it starts again at 2 a day.
+- **Email check, twice in every run:** at the start and at the end Claude looks in your Gmail for a warning from Instagram. It only reads mail from Instagram, and stops if it finds one.
 - **Order for every person:** checks, then follow, then a wait, then the message, by a fixed checklist at the top of the guide.
 - **Only a follow before the message:** no likes, no comments, no story views.
 - **First message:** two short bubbles, written fresh for each person: something real about them and one easy question, then one thing you noticed that could work better for them. No offer, link, emoji, name or company. No templates, no invented facts.
