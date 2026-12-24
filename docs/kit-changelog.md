@@ -2,6 +2,10 @@
 
 Every change to `phase1/GUIDE-FOR-CLAUDE.md`, newest first. Added by `npm run kit:lock`; do not edit by hand.
 
+## 2026-12-24.5
+
+A short wait before the last look, so two runs writing the same row see each other's text.
+
 ## 2026-12-24.4
 
 Second paper round: every log line carries its run's number, so a crashed run is told apart from a busy one; a run is never silent for more than 20 minutes; the first message gets the same last look as the follow-up (pause, row, count), and its row is read before the chat.

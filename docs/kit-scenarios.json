@@ -69,7 +69,7 @@
   {"id": "unclear-follow-up-not-repeated", "section": "4.5", "expected": "An unclear follow-up counts as sent.", "mustContain": "If it does not appear, or it is unclear, it counts as sent: never resend"},
   {"id": "nothing-true-means-skip", "section": "4.4", "expected": "No true thing to say means skip, never an invented fault.", "mustContain": "do not invent a fault: skip"},
   {"id": "one-row-per-account", "section": "2.4", "expected": "Each Instagram account has its own row, check, level and runs.", "mustContain": "**One row for each Instagram account.**"},
-  {"id": "overlap-counts-again", "section": "4.4", "expected": "Overlapping runs count again after writing the line.", "mustContain": "**Right after writing the line, count once more, and look at the pause and the row too:**"},
+  {"id": "overlap-counts-again", "section": "4.4", "expected": "Overlapping runs count again after writing the line.", "mustContain": "**Right after writing the line, count once more, and look at the pause and the row too**"},
   {"id": "one-run-at-a-time", "section": "6", "expected": "Two runs never work one account together.", "mustContain": "**One run at a time for each account.**"},
   {"id": "pause-reread-before-actions", "section": "6", "expected": "A pause written by another run is seen before every action.", "mustContain": "**Read items 2 and 3 again right before every follow, first message and follow-up,**"},
   {"id": "follow-up-needs-visible-first-dm", "section": "4.5", "expected": "No follow-up into a chat without our first message.", "mustContain": "**Our first message must be visible in it, and no follow-up from us.**"},
@@ -79,5 +79,5 @@
   {"id": "follow-up-oldest-first", "section": "4.5", "expected": "Over the maximum, the oldest go first and the rest wait.", "mustContain": "**Oldest `dm_sent_at` first; the rest wait**"},
   {"id": "old-check-never-lifts-pause", "section": "2.4", "expected": "Only a check done after the last warning can end a pause.", "mustContain": "an older check never lifts a pause"},
   {"id": "run-start-is-logged", "section": "6", "expected": "A run announces itself, so two runs starting together see each other.", "mustContain": "write your `run started` line, then read the log again"},
-  {"id": "follow-up-looks-once-more", "section": "4.5", "expected": "Pause, maximum and row are checked again after logging a follow-up and before sending it.", "mustContain": "**Right after writing the line, look once more:**"}
+  {"id": "follow-up-looks-once-more", "section": "4.5", "expected": "Pause, maximum and row are checked again after logging a follow-up and before sending it.", "mustContain": "**Right after writing the line, look once more**"}
 ]
