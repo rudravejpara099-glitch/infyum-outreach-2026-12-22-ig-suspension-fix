@@ -51,7 +51,7 @@ Instagram actions happen only between **11:00 am and 10:00 pm US Eastern**, so i
 - **Stops at the first Instagram warning:** the account rests for at least 3 days, you find and fix the cause together, and it starts again at 2 a day.
 - **Email check, twice in every run:** at the start and at the end Claude looks in your Gmail for a warning from Instagram. It only reads mail from Instagram, and stops if it finds one.
 - **Order for every person:** checks, then follow, then a wait, then the message, by a fixed checklist at the top of the guide.
-- **Only a follow before the message:** no likes, no comments, no story views.
+- **Only a follow before the message:** no likes, no comments, no reactions. Claude watches their current story once, if there is one, and reads their recent posts, so that the message is about something new and true.
 - **First message:** two short bubbles, written fresh for each person: something real about them and one easy question, then one thing you noticed that could work better for them. No offer, link, emoji, name or company. No templates, no invented facts.
 - **Follow-up:** one short one, only if the person has not replied after 3 to 4 days. Never a second. They have no daily limit of their own; the oldest go first. The moment they reply, the conversation is yours, and you make the offer by hand.
 - **Timing:** every wait is random and human, never shorter than 1 minute between people and 5 minutes between the follow and the message, and never the same pattern twice.
