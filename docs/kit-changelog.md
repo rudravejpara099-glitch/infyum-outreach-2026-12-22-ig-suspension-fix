@@ -2,6 +2,10 @@
 
 Every change to `phase1/GUIDE-FOR-CLAUDE.md`, newest first. Added by `npm run kit:lock`; do not edit by hand.
 
+## 2026-12-26.2
+
+Someone already set up skips the setup in a new chat; safety check steps get their own names; Gmail sign-in is asked for in step 3
+
 ## 2026-12-26.1
 
 Setup opens with the plan and leads through 7 steps, Claude in Chrome first; every chat opens with today's plan; reply rate this week goes in the Sheet

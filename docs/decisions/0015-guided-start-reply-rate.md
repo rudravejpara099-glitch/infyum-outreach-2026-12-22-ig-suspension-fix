@@ -14,3 +14,8 @@ The owner wants the session to lead the user (the plan, what to do first, what i
 - "This week" is the last 7 days, not Monday to Sunday.
 - It is a value Claude writes, not a formula, so it changes no existing formula and needs no manual edit of the Sheet.
 - It does not decide the daily level. That still uses people who replied or already got their follow-up, because a fresh message had no time to be answered.
+
+## Added after a walk-through (2026-12-26)
+- A user who is already set up and pastes the start text in a new chat goes straight to today's plan (2).
+- The five steps of the safety check are called "check 1 of 5" to the user, so they do not mix with the 7 setup steps (2).
+- The Gmail sign-in is asked for in step 3, as the welcome says (2.3).

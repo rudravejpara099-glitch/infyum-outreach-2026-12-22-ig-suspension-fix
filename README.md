@@ -20,6 +20,8 @@ completely, to the line END OF GUIDE, and follow it exactly. I am a user, not a 
 
 Claude first shows you the whole plan and what it needs from you, then takes you through 7 steps, one at a time: the Claude in Chrome extension, a short interview, the Instagram and Gmail sign-in, the account safety check, connecting **Apify** (required, free plan is enough) and **Google Sheets** (required for the INFYUM team, with the Google account the team Sheet is shared with), and the first run. In every later chat it opens with today's plan.
 
+**The next day:** say "go" in the same chat, or open a new chat and paste the same text again. Claude finds you in the Sheet and skips the setup.
+
 ## What you can say
 
 | You say | Claude does |
