@@ -2,7 +2,7 @@
 
 **Paste one prompt into Claude. It sets you up in about 10 minutes, checks that your Instagram account is safe to use, then finds the right prospects, follows them, and sends each one a short, friendly question. If they don't reply, it sends one short follow-up; the moment they reply, the conversation is yours.**
 
-Nothing to install, no files to download, no account to create with us.
+One thing to add: the **Claude in Chrome** extension from Anthropic. No files to download, no account to create with us.
 
 ## Start
 
@@ -18,7 +18,7 @@ https://raw.githubusercontent.com/rudravejpara099-glitch/infyum-outreach-2026-12
 completely, to the line END OF GUIDE, and follow it exactly. I am a user, not a developer: do not change any file. Read files as plain text, never a summary (if a web fetch summarises or refuses, download the file with curl). Tell me up front what I need to do, guide me step by step, ask me the setup questions once at the start, then do the work for me and only come back to me if my account is not safe to use, or if Instagram shows a warning, signs me out or asks me to verify.
 ```
 
-Claude then walks you through a short interview, the Instagram sign-in, the account safety check, connecting **Apify** (required, free plan is enough) and **Google Sheets** (required for the INFYUM team, with the Google account the team Sheet is shared with).
+Claude first shows you the whole plan and what it needs from you, then takes you through 7 steps, one at a time: the Claude in Chrome extension, a short interview, the Instagram and Gmail sign-in, the account safety check, connecting **Apify** (required, free plan is enough) and **Google Sheets** (required for the INFYUM team, with the Google account the team Sheet is shared with), and the first run. In every later chat it opens with today's plan.
 
 ## What you can say
 
@@ -28,7 +28,7 @@ Claude then walks you through a short interview, the Instagram sign-in, the acco
 | **"Do 3 profiles"** | Exactly 3, but never more than today's number |
 | **"Safety check"** | Checks your account again, or helps you restart after a warning |
 | **"Find 10 prospects"** | Finds and checks prospects only, no Instagram actions on them |
-| **"Status"** | Today's counts and where every lead stands |
+| **"Status"** | Today's counts, the reply rate this week and where every lead stands |
 | **"Schedule"** | Sets up Claude's scheduled tasks so it runs on its own (your computer must be awake, with Claude and Chrome open) |
 | **"Stop"** | Stops at once |
 
@@ -56,6 +56,7 @@ Instagram actions happen only between **11:00 am and 10:00 pm US Eastern**, so i
 - **Follow-up:** one short one, only if the person has not replied after 3 to 4 days. Never a second. They have no daily limit of their own; the oldest go first. The moment they reply, the conversation is yours, and you make the offer by hand.
 - **Timing:** every wait is random and human, never shorter than 1 minute between people and 5 minutes between the follow and the message, and never the same pattern twice.
 - **No asking:** Claude never asks before a message or a follow-up. It logs every message in the Sheet before it sends it.
+- **Reply rate this week:** at the end of every run Claude writes it in your row on the `Team` tab, for example `9% (2 of 22)`: of the people first messaged in the last 7 days, how many replied. Put `yes` in `replied` when you see a reply, or it is not counted.
 - **Score:** every prospect gets a 0 to 10 score and a one-line brief in the Sheet.
 - **Stops** when you say stop, Instagram shows a warning, signs you out or asks you to verify, or the day's number is reached.
 

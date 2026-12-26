@@ -88,5 +88,11 @@
   {"id": "follow-up-oldest-first", "section": "4.5", "expected": "The oldest follow-ups go first.", "mustContain": "**oldest `dm_sent_at` first**"},
   {"id": "old-check-never-lifts-pause", "section": "2.4", "expected": "Only a check done after the last warning can end a pause.", "mustContain": "an older check never lifts a pause"},
   {"id": "run-start-is-logged", "section": "6", "expected": "A run announces itself, so two runs starting together see each other.", "mustContain": "write your `run started` line, then read the log again"},
-  {"id": "follow-up-looks-once-more", "section": "4.5", "expected": "Pause and row are checked again after logging a follow-up and before sending it.", "mustContain": "**Right after writing the line, look once more**"}
+  {"id": "follow-up-looks-once-more", "section": "4.5", "expected": "Pause and row are checked again after logging a follow-up and before sending it.", "mustContain": "**Right after writing the line, look once more**"},
+  {"id": "guided-setup-plan-first", "section": "2.1", "expected": "The setup opens with the whole plan and what is needed, then goes step by step.", "mustContain": "I'll take you through them one by one"},
+  {"id": "guided-setup-you-lead", "section": "2", "expected": "Claude leads the setup; the user never has to ask what comes next.", "mustContain": "**You lead, the user follows:**"},
+  {"id": "chrome-extension-step-one", "section": "2.1", "expected": "The Claude in Chrome extension is step 1 of the setup.", "mustContain": "1. **Claude in Chrome:** add this extension"},
+  {"id": "later-session-plan", "section": "3", "expected": "Every later chat opens with today's plan.", "mustContain": "**Open every later session with today's plan.**"},
+  {"id": "reply-rate-this-week", "section": "6", "expected": "The reply rate of the last 7 days is written to the Sheet after every run.", "mustContain": "**The reply rate this week (for the user to see).**"},
+  {"id": "reply-rate-not-for-level", "section": "6", "expected": "The weekly rate is information only; the level uses the settled rate.", "mustContain": "It is a quick look, not the rate that decides the level"}
 ]
