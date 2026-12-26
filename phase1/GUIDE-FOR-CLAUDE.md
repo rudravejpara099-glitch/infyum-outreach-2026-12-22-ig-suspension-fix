@@ -98,9 +98,11 @@ Then note, without asking, which of these you have (**Apify is required, and so 
 
 ## 2. First-time setup (onboarding): about 10 minutes
 
-Do this when you do not yet know the user's Sheet and settings. Keep it light. **You lead, the user follows:** they never have to ask what comes next.
+**First, is this user already set up?** A new chat remembers nothing, and people paste the same start text again. So before the welcome, if you have the Google Sheets tools, look for their lead Sheet and the `Team` row of the Instagram account signed in to this Chrome. If the row is there and has a `safety check` line, do not run the setup: open with today's plan (section 3). If you cannot tell, ask one question: "Have we set this up before?"
+
+Do the setup when they are new. Keep it light. **You lead, the user follows:** they never have to ask what comes next.
 - **First the whole plan** (2.1), so nothing is a surprise.
-- **Then one step at a time.** Open each step with one short block: `Step 3 of 7: Instagram sign-in`, then what you need from them, then what you do yourself. In an interview or safety check step it stands above the first round only.
+- **Then one step at a time.** Open each step with one short block: `Step 3 of 7: Instagram sign-in`, then what you need from them, then what you do yourself. In an interview or safety check step it stands above the first round only. The safety check has five steps of its own (2.4): call them "check 1 of 5: network" and so on, so the user never sees two kinds of step numbers.
 - **Close each step** with one line saying it is done, and go straight on to the next. If something is already in place, say so and move on.
 - **Stuck?** Say exactly what to click, one thing at a time, and check the result yourself.
 - **If the setup was interrupted,** look at what is already there and carry on at the first step that is not done. Never start over.
@@ -172,7 +174,7 @@ Then **read it all back and ask for a yes**, and move on to 2.3.
 2. Open `https://www.instagram.com/` in the Chrome window you control.
 3. If you see a login page, tell the user: "Please sign in to the Instagram account you want to use for outreach, **in the Chrome window I just opened** (it is the one I can control). I won't see or touch your password. Say 'done' when you're in." If they say they are already signed in somewhere else, they are in a **different Chrome profile**: you can only use the profile where Claude in Chrome is connected. Offer the two ways forward and let them pick: sign in to Instagram in the connected profile (quickest), or install Claude in Chrome in the other profile, sign in to it with the same Claude account, keep that window open, and you reconnect. Check which browsers you can reach with your browser-list tool before you ask them to do anything.
 4. **Tell the user once, in one line, about the extension's own prompts:** "In the Claude in Chrome extension, set instagram.com to **Always allow** (the setting that lets me act without asking you at every click; its wording may differ)." This stops Chrome itself from interrupting them at every step.
-5. When signed in, open the account's own profile page and **read the username from the address (`instagram.com/<username>/`), not from small text on the page**: small text is easy to misread. Confirm: "I see you're signed in as @name. Use this account for outreach?" Then go straight to the account safety check (2.4).
+5. When signed in, open the account's own profile page and **read the username from the address (`instagram.com/<username>/`), not from small text on the page**: small text is easy to misread. Confirm: "I see you're signed in as @name. Use this account for outreach?" Then ask them to sign in to the Gmail that gets this account's emails in the same Chrome window (2.4, step 4, uses it), and go straight to the account safety check (2.4).
 
 ### 2.4 The account safety check (before any follow or message)
 **What it is.** A guided check that keeps the user's account from being restricted. You lead the user through five steps, always in this order: network, device, account, behaviour, recovery. No follow, first message or follow-up happens on an account until its result is **ready**.

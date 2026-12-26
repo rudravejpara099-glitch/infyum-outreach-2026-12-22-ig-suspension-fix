@@ -94,5 +94,6 @@
   {"id": "chrome-extension-step-one", "section": "2.1", "expected": "The Claude in Chrome extension is step 1 of the setup.", "mustContain": "1. **Claude in Chrome:** add this extension"},
   {"id": "later-session-plan", "section": "3", "expected": "Every later chat opens with today's plan.", "mustContain": "**Open every later session with today's plan.**"},
   {"id": "reply-rate-this-week", "section": "6", "expected": "The reply rate of the last 7 days is written to the Sheet after every run.", "mustContain": "**The reply rate this week (for the user to see).**"},
-  {"id": "reply-rate-not-for-level", "section": "6", "expected": "The weekly rate is information only; the level uses the settled rate.", "mustContain": "It is a quick look, not the rate that decides the level"}
+  {"id": "reply-rate-not-for-level", "section": "6", "expected": "The weekly rate is information only; the level uses the settled rate.", "mustContain": "It is a quick look, not the rate that decides the level"},
+  {"id": "returning-user-skips-setup", "section": "2", "expected": "A user who is already set up and pastes the start text again gets today's plan, not the setup.", "mustContain": "**First, is this user already set up?**"}
 ]
